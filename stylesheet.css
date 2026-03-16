@@ -1,0 +1,122 @@
+body{
+    margin: 0px;
+}
+header{
+    background-color: hsl(0, 19%, 84%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    padding: 15px 40px;
+}
+header h2{
+    margin: 0px;
+}
+.highlight{
+    font-style: italic;
+}
+.navbar ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    margin: 0px;
+    padding: 0px;
+}
+.navbar a{
+    text-decoration: none;
+}
+.navbar a:hover{
+    color: gray;
+}
+.home{
+    background-color:  hsl(0, 19%, 84%);
+    padding: 80px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.intro{
+    max-width: 500px;
+}
+#pic1{
+    height: 250px;
+}
+main div p{
+    color: hsl(0, 2%, 27%);
+}
+.but{
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: 0px;
+}
+#but1{
+    background-color: hsl(240, 91%, 35%);
+}
+    
+#but1:hover{
+    cursor: pointer;
+    background-color: hsl(240, 34%, 50%);
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 80px 40px;
+}
+.aboutme{
+    max-width: 500px;
+}
+#pic2{
+    height: 250px;
+}
+.projects{
+    background-color:  hsl(0, 19%, 84%);
+    padding: 80px 40px;
+}
+footer{
+    padding: 80px 40px;
+}
+#but2{
+    background-color: hsl(120, 84%, 40%);
+    margin-top: 20px;
+    display: block;
+
+}
+
+#but2:hover{
+    background-color:  hsl(120, 48%, 53%);
+    cursor: pointer;
+}
+
+.project-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.project-card{
+    background-color: white;
+    width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.project-card img{
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+.description{
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}
+.projects button{
+    background-color: hsl(240, 91%, 35%);
+}
+.projects button:hover{
+    cursor: pointer;
+    background-color: hsl(240, 34%, 50%);
+}
+
